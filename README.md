@@ -1,6 +1,18 @@
-# Gerenciador de Tarefas - PonteTech
+# Gerenciador de Tarefas
 
 Sistema completo de gerenciamento de tarefas com autenticação JWT.
+
+### Interface de Cadastro e Login
+
+![Cadastro e Login](./img/Login.png)
+
+### Dashboard e Tarefas
+
+![Tela Inicial](./img/TelaInicial.png)
+
+### Edição de Tarefas
+
+![Editar Tarefas](./img/Edicao.png)
 
 ## Tecnologias
 
